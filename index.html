@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <title>Examen</title>
+    <style>
+body {
+    font-family: 'Poppins';font-size: 22px;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>Helpdesk - Tickets</h1>
+        <nav>
+            <ul>
+                <li><a href="#tickets">tickets</a></li>
+                <li><a href="#recherche">recherche</a></li>
+                <li><a href=" #nouveau">nouveau</a></li>
+            </ul>
+        </nav>
+                <button class="button">Afficher/Masquer Tickets ouverts </button>
+                <div class="infos">Tickets ouverts : 4</div> 
+        <form>
+    <label for="champ-recherche">Texte :</label>
+    <input type="text" id="champ-recherche">
+    <p id="resultat-recherche"></p>
+        </form>
+    </header>
+    <br>
+    <br>
+    <main>
+        <br>
+        <article id="main-article" class="article">
+          <h3>Titre du problème : Problème connexion LAN</h3>
+              <p1>Auteur de la demande : Jean Fils</p1>
+              <br>
+             <a1>Priorité : "Haute"</a1>
+        </article>
+        <br>
+        <article id="main-article" class="article">
+          <h3>Titre du problème : Écran noir au démarrage</h3>
+              <p1>Auteur de la demande : Jean Fils</p1>
+              <br>
+             <a1>Priorité : "Haute"</a1>
+        </article>
+        <br>
+        <article id="main-article" class="article">
+          <h3>Titre du problème : Imprimente cassé</h3>
+              <p1>Auteur de la demande : Jean Fils</p1>
+              <br>
+             <a1>Priorité : "Haute"</a1>
+        </article>
+        <br>
+        <article id="main-article" class="article">
+          <h3>Titre du problème : PC trop lent</h3>
+              <p1>Auteur de la demande : Jean Fils</p1>
+              <br>
+             <a1>Priorité : "Haute"</a1>
+        </article>
+    </main>
+
+    <section id="tickets-section">
+    <h2>Tickets</h2>
+    <form id="form-ticket">
+        <label for="titre-ticket">Titre du ticket :</label>
+        <input type="text" id="titre-ticket" required>
+
+        <label for="auteur-ticket">Nom de l'auteur :</label>
+        <input type="text" id="auteur-ticket" required>
+
+        <button type="button" id="creer-ticket">Créer le ticket</button>
+    </form>
+
+    <div id="tickets-list"></div>
+</section>
+
+    <footer class="footer">
+        <p> Maxence MICAND</p>
+        <p>Le : 06/01/2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
